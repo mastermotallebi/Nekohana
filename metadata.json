@@ -1,0 +1,8 @@
+{
+  "name": "نِکوهانا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نِکوهانا— فروش آنلاین انواع پوشاک زنانه وارداتی از ترکیه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

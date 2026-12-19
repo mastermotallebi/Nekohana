@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F6F2E9"/>
+  <ellipse cx="200" cy="340" rx="92" ry="12" fill="#E6DDCC"/>
+  <g transform="translate(0, 8)">
+    <!-- Knit Sleeves -->
+    <path d="M132 96 L74 150 L62 274 L104 278 L122 184 L134 166 Z" fill="#F5E5B8" stroke="#C7AD72" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M268 96 L326 150 L338 274 L296 278 L278 184 L266 166 Z" fill="#F5E5B8" stroke="#C7AD72" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Ribbed Cuffs -->
+    <path d="M62 254 L106 258 L104 278 L62 274 Z" fill="#EBD59B" stroke="#C7AD72" stroke-width="2"/>
+    <path d="M338 254 L294 258 L296 278 L338 274 Z" fill="#EBD59B" stroke="#C7AD72" stroke-width="2"/>
+    <!-- Cardigan Body -->
+    <path d="M156 80 L200 132 L244 80 L270 98 L262 292 H138 L130 98 Z" fill="#FAECC6" stroke="#C7AD72" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Cable Knit Texture Lines -->
+    <path d="M162 128 Q154 148 162 168 Q170 188 162 208 Q154 228 162 248" stroke="#DFC78B" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M238 128 Q246 148 238 168 Q230 188 238 208 Q246 228 238 248" stroke="#DFC78B" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <!-- Bottom Ribbed Hem -->
+    <rect x="138" y="274" width="124" height="22" rx="3" fill="#EBD59B" stroke="#C7AD72" stroke-width="2"/>
+    <path d="M152 274 V296 M166 274 V296 M180 274 V296 M220 274 V296 M234 274 V296 M248 274 V296" stroke="#C7AD72" stroke-width="1.5" opacity="0.6"/>
+    <!-- V-Neck Trim -->
+    <path d="M156 80 L200 138 L244 80" stroke="#C7AD72" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.4"/>
+    <path d="M200 138 V296" stroke="#C7AD72" stroke-width="2"/>
+    <!-- Tortoiseshell Espresso Buttons -->
+    <circle cx="200" cy="166" r="6" fill="#4A120C" stroke="#2D0905" stroke-width="1.2"/>
+    <circle cx="200" cy="198" r="6" fill="#4A120C" stroke="#2D0905" stroke-width="1.2"/>
+    <circle cx="200" cy="230" r="6" fill="#4A120C" stroke="#2D0905" stroke-width="1.2"/>
+    <circle cx="200" cy="262" r="6" fill="#4A120C" stroke="#2D0905" stroke-width="1.2"/>
+    <!-- Pocket Flaps -->
+    <path d="M150 226 H180 V248 C180 252 150 252 150 248 Z" fill="#F4E2B0" stroke="#C7AD72" stroke-width="1.5"/>
+    <path d="M220 226 H250 V248 C250 252 220 252 220 248 Z" fill="#F4E2B0" stroke="#C7AD72" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F6F2E9"/>
+  <ellipse cx="200" cy="340" rx="108" ry="13" fill="#E6DDCC"/>
+  <g transform="translate(0, 4)">
+    <!-- Soft Draped Silk Scarf -->
+    <path d="M108 102 C148 72 252 72 292 102 L318 286 C268 310 232 292 200 296 C168 292 132 310 82 286 Z" fill="#FDF6C3" stroke="#CBB77B" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Burgundy Framed Border -->
+    <path d="M122 114 C156 90 244 90 278 114 L298 272 C258 290 226 276 200 280 C174 276 142 290 102 272 Z" fill="none" stroke="#6B1D14" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M132 124 C162 104 238 104 268 124 L286 264 C252 278 224 266 200 270 C176 266 148 278 114 264 Z" fill="none" stroke="#6B1D14" stroke-width="1.5" opacity="0.6"/>
+    <!-- Delicate Rose-Petal Motif Center -->
+    <g transform="translate(200, 196)">
+      <circle r="44" fill="#F9EBA8" stroke="#6B1D14" stroke-width="1.5" opacity="0.7"/>
+      <path d="M0 -28 C16 -24 28 -8 24 10 C20 24 4 30 -10 26 C-24 22 -30 6 -24 -10 C-20 -20 -10 -28 0 -28 Z" fill="#6B1D14" opacity="0.14"/>
+      <path d="M0 -20 C12 -18 20 -6 16 8 C12 18 0 22 -10 16 C-20 10 -20 -6 -10 -16" stroke="#4A120C" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M-2 -10 C6 -10 10 -2 6 4 C2 10 -6 8 -8 0" stroke="#4A120C" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <!-- Subtle Cat-Ear Botanical Accent -->
+      <path d="M-28 -18 L-34 -38 L-14 -28" stroke="#4A120C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M28 -18 L34 -38 L14 -28" stroke="#4A120C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <!-- Draped Silk Ribbon Fold -->
+    <path d="M138 196 C168 172 232 216 268 188" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.32" fill="none"/>
+    <!-- Delicate Corner Fringes -->
+    <path d="M90 290 L86 308 M104 294 L102 312 M296 294 L298 312 M310 290 L314 308" stroke="#CBB77B" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

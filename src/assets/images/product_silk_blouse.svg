@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F6F2E9"/>
+  <ellipse cx="200" cy="346" rx="88" ry="12" fill="#E6DDCC"/>
+  <g transform="translate(0, 6)">
+    <!-- Sleeves -->
+    <path d="M138 112 L88 156 L72 252 L106 258 L126 178 L138 164 Z" fill="#FFFDF9" stroke="#D9CBB8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M262 112 L312 156 L328 252 L294 258 L274 178 L262 164 Z" fill="#FFFDF9" stroke="#D9CBB8" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Cuffs -->
+    <rect x="69" y="248" width="38" height="16" rx="4" transform="rotate(9 88 256)" fill="#F3EADF" stroke="#C8B6A0" stroke-width="2"/>
+    <rect x="293" y="248" width="38" height="16" rx="4" transform="rotate(-9 312 256)" fill="#F3EADF" stroke="#C8B6A0" stroke-width="2"/>
+    <!-- Blouse Body -->
+    <path d="M150 96 C168 106 232 106 250 96 L264 114 L256 294 C228 308 172 308 144 294 L136 114 Z" fill="#FFFFFF" stroke="#D5C5B0" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Soft Drape Shadows -->
+    <path d="M168 134 C166 196 164 250 158 292" stroke="#EFE6D8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M232 134 C234 196 236 250 242 292" stroke="#EFE6D8" stroke-width="4" stroke-linecap="round"/>
+    <!-- Placket & Pearl Buttons -->
+    <line x1="200" y1="128" x2="200" y2="298" stroke="#E5D9C7" stroke-width="2"/>
+    <circle cx="200" cy="176" r="4" fill="#FBF5E9" stroke="#BFA589" stroke-width="1.5"/>
+    <circle cx="200" cy="206" r="4" fill="#FBF5E9" stroke="#BFA589" stroke-width="1.5"/>
+    <circle cx="200" cy="236" r="4" fill="#FBF5E9" stroke="#BFA589" stroke-width="1.5"/>
+    <circle cx="200" cy="266" r="4" fill="#FBF5E9" stroke="#BFA589" stroke-width="1.5"/>
+    <!-- Burgundy Tie Bow Collar -->
+    <path d="M158 92 C176 80 224 80 242 92 L248 112 C226 124 174 124 152 112 Z" fill="#6B1D14"/>
+    <path d="M196 116 C168 104 148 118 162 136 C174 144 192 128 198 122" fill="#7C261B" stroke="#4A120C" stroke-width="1.5"/>
+    <path d="M204 116 C232 104 252 118 238 136 C226 144 208 128 202 122" fill="#7C261B" stroke="#4A120C" stroke-width="1.5"/>
+    <path d="M194 124 L182 178 L194 170 L200 128 Z" fill="#6B1D14"/>
+    <path d="M206 124 L218 178 L206 170 L200 128 Z" fill="#54140D"/>
+    <circle cx="200" cy="120" r="9" fill="#4A120C"/>
+    <!-- Subtle Floral Stitch Mark -->
+    <path d="M226 168 Q232 162 238 168 Q232 174 226 168 Z" fill="#D4B5A0" opacity="0.6"/>
+  </g>
+</svg>

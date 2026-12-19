@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F6F2E9"/>
+  <ellipse cx="200" cy="356" rx="102" ry="12" fill="#E6DDCC"/>
+  <g transform="translate(0, 4)">
+    <!-- Waistband -->
+    <path d="M132 54 H268 L274 84 H126 Z" fill="#6C85A3" stroke="#49607A" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Wide Legs -->
+    <path d="M126 84 L96 342 H178 L200 172 L222 342 H304 L274 84 Z" fill="#7D96B5" stroke="#49607A" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Subtle Denim Wash Highlights -->
+    <path d="M136 124 L118 312" stroke="#9DB3CE" stroke-width="14" stroke-linecap="round" opacity="0.35"/>
+    <path d="M264 124 L282 312" stroke="#9DB3CE" stroke-width="14" stroke-linecap="round" opacity="0.35"/>
+    <!-- Center Crease / Seam -->
+    <path d="M138 342 L158 112" stroke="#627A97" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6"/>
+    <path d="M262 342 L242 112" stroke="#627A97" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6"/>
+    <!-- Hem Cuffs -->
+    <path d="M98 332 H179" stroke="#49607A" stroke-width="2"/>
+    <path d="M221 332 H302" stroke="#49607A" stroke-width="2"/>
+    <!-- Pockets & Fly -->
+    <path d="M128 96 Q154 106 164 134" stroke="#E0C38E" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M272 96 Q246 106 236 134" stroke="#E0C38E" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M200 84 V142 Q196 154 186 156" stroke="#E0C38E" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <!-- Belt Loops -->
+    <rect x="144" y="54" width="6" height="30" rx="1.5" fill="#5D7592"/>
+    <rect x="250" y="54" width="6" height="30" rx="1.5" fill="#5D7592"/>
+    <rect x="197" y="54" width="6" height="30" rx="1.5" fill="#5D7592"/>
+    <!-- Brass Button -->
+    <circle cx="200" cy="69" r="5.5" fill="#C9A25B" stroke="#7A5A23" stroke-width="1.5"/>
+    <!-- Subtle Brown Leather Patch on Waist -->
+    <rect x="214" y="58" width="22" height="14" rx="2" fill="#4A120C" opacity="0.8"/>
+  </g>
+</svg>

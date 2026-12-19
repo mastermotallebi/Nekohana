@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F6F2E9"/>
+  <ellipse cx="200" cy="350" rx="116" ry="13" fill="#E6DDCC"/>
+  <g transform="translate(0, 6)">
+    <!-- Satin Pleated Midi Skirt Silhouette -->
+    <path d="M148 76 L252 76 L316 322 C276 336 240 326 200 332 C160 326 124 336 84 322 Z" fill="#6B1D14" stroke="#4A120C" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Lustrous Pleat Folds -->
+    <path d="M158 84 L112 326 L130 329 L170 84 Z" fill="#82291F" opacity="0.65"/>
+    <path d="M180 84 L156 328 L174 330 L192 84 Z" fill="#4A120C" opacity="0.45"/>
+    <path d="M198 84 L194 332 L212 331 L208 84 Z" fill="#8F3428" opacity="0.6"/>
+    <path d="M218 84 L232 328 L250 328 L228 84 Z" fill="#4A120C" opacity="0.4"/>
+    <path d="M240 84 L272 329 L292 324 L250 84 Z" fill="#82291F" opacity="0.6"/>
+    <!-- Waistband -->
+    <path d="M145 58 H255 L254 84 H146 Z" fill="#4A120C" stroke="#2D0905" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M148 66 H252" stroke="#8C4E45" stroke-width="1.5" opacity="0.5"/>
+    <!-- Subtle Satin Highlight Sheen -->
+    <path d="M140 160 Q200 182 268 154" stroke="#C98A7F" stroke-width="18" opacity="0.12" stroke-linecap="round"/>
+  </g>
+</svg>
